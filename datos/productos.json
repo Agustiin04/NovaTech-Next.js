@@ -1,0 +1,262 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "iPhone 15 Pro Max",
+      "precio": 1199,
+      "precioOriginal": 1399,
+      "descripcion": "El smartphone más avanzado con chip A17 Pro y cámara de 48MP",
+      "descripcionLarga": "El iPhone 15 Pro Max representa lo último en innovación tecnológica. Con su marco de titanio aerospace-grade, es el iPhone más liviano y resistente. La cámara triple de 48MP te permite capturar fotos con calidad profesional, mientras que el chip A17 Pro ofrece un rendimiento sin precedentes para gaming y productividad.",
+      "imagen": "📱",
+      "categoria": "Smartphones",
+      "marca": "Apple",
+      "especificaciones": [
+        "Pantalla: 6.7\" Super Retina XDR",
+        "Chip: A17 Pro con Neural Engine",
+        "Cámara: Triple 48MP + 12MP + 12MP",
+        "Almacenamiento: 256GB",
+        "Batería: Hasta 29 horas de video",
+        "Conectividad: 5G, Wi-Fi 6E"
+      ],
+      "oferta": true,
+      "descuento": 15,
+      "stock": 15,
+      "rating": 4.8
+    },
+    {
+      "id": 2,
+      "nombre": "MacBook Air M3",
+      "precio": 1299,
+      "descripcion": "Laptop ultradelgada con chip M3 y pantalla Liquid Retina",
+      "descripcionLarga": "La MacBook Air con chip M3 lleva el rendimiento y la portabilidad al siguiente nivel. Diseñada para creativos y profesionales, ofrece hasta 18 horas de batería y un rendimiento excepcional en un diseño increíblemente delgado.",
+      "imagen": "💻",
+      "categoria": "Laptops",
+      "marca": "Apple",
+      "especificaciones": [
+        "Pantalla: 13.6\" Liquid Retina",
+        "Chip: Apple M3 con 8-core CPU",
+        "Memoria: 8GB Unified Memory",
+        "Almacenamiento: 256GB SSD",
+        "Batería: Hasta 18 horas",
+        "Peso: 1.24 kg"
+      ],
+      "stock": 8,
+      "rating": 4.7
+    },
+    {
+      "id": 3,
+      "nombre": "Sony WH-1000XM5",
+      "precio": 399,
+      "precioOriginal": 449,
+      "descripcion": "Audífonos noise cancelling con sonido de alta resolución",
+      "descripcionLarga": "Los WH-1000XM5 de Sony ofrecen la mejor cancelación de ruido del mercado con procesadores V1 integrados. Disfruta de audio de alta resolución y comodidad excepcional durante todo el día.",
+      "imagen": "🎧",
+      "categoria": "Audio",
+      "marca": "Sony",
+      "especificaciones": [
+        "Cancelación de ruido: Procesador V1 Integrado",
+        "Batería: Hasta 30 horas",
+        "Carga rápida: 3 horas en 3 minutos",
+        "Conectividad: Bluetooth 5.2",
+        "Peso: 250g",
+        "Micrófonos: 8 micrófonos para llamadas"
+      ],
+      "oferta": true,
+      "descuento": 12,
+      "stock": 25,
+      "rating": 4.9
+    },
+    {
+      "id": 4,
+      "nombre": "Apple Watch Series 9",
+      "precio": 429,
+      "descripcion": "Reloj inteligente con monitor avanzado de salud y fitness",
+      "descripcionLarga": "El Apple Watch Series 9 lleva el cuidado de la salud al siguiente nivel con monitores avanzados de sueño, oxígeno en sangre y ECG. Perfecto para un estilo de vida activo y saludable.",
+      "imagen": "⌚",
+      "categoria": "Wearables",
+      "marca": "Apple",
+      "especificaciones": [
+        "Pantalla: Always-On Retina",
+        "Chip: S9 SiP",
+        "Batería: Hasta 18 horas",
+        "Resistencia: Agua 50m",
+        "Salud: ECG, oxígeno en sangre",
+        "Conectividad: GPS + Cellular"
+      ],
+      "stock": 30,
+      "rating": 4.6
+    },
+    {
+      "id": 5,
+      "nombre": "PlayStation 5",
+      "precio": 499,
+      "precioOriginal": 599,
+      "descripcion": "Consola de última generación con gráficos 4K y SSD ultrarrápido",
+      "descripcionLarga": "La PlayStation 5 redefine el gaming con gráficos 4K a 120fps, SSD ultrarrápido y tecnología de feedback háptico. Experimenta los juegos como nunca antes.",
+      "imagen": "🎮",
+      "categoria": "Gaming",
+      "marca": "Sony",
+      "especificaciones": [
+        "CPU: AMD Zen 2 8-core",
+        "GPU: 10.28 TFLOPs",
+        "Memoria: 16GB GDDR6",
+        "Almacenamiento: 825GB SSD",
+        "Resolución: 4K 120Hz",
+        "Características: Ray Tracing, 3D Audio"
+      ],
+      "oferta": true,
+      "descuento": 17,
+      "stock": 12,
+      "rating": 4.9
+    },
+    {
+      "id": 6,
+      "nombre": "Samsung Odyssey G9",
+      "precio": 1299,
+      "precioOriginal": 1599,
+      "descripcion": "Monitor curvo 49\" QLED 240Hz para gaming y productividad",
+      "descripcionLarga": "El Odyssey G9 de Samsung ofrece una experiencia inmersiva con su pantalla super ultra-wide de 49\", tecnología QLED y tasa de refresco de 240Hz. Ideal para gaming y multitarea.",
+      "imagen": "🖥️",
+      "categoria": "Monitores",
+      "marca": "Samsung",
+      "especificaciones": [
+        "Pantalla: 49\" QLED Curva 1000R",
+        "Resolución: 5120x1440",
+        "Tasa de refresco: 240Hz",
+        "Tiempo respuesta: 1ms",
+        "Conexiones: DisplayPort, HDMI, USB",
+        "HDR: HDR1000"
+      ],
+      "oferta": true,
+      "descuento": 19,
+      "stock": 7,
+      "rating": 4.7
+    },
+    {
+      "id": 7,
+      "nombre": "AirPods Pro 2",
+      "precio": 249,
+      "descripcion": "Audífonos inalámbricos con cancelación activa de ruido",
+      "descripcionLarga": "Los AirPods Pro 2 ofrecen cancelación activa de ruido de última generación, audio espacial y resistencia al agua. Sonido cristalino en un diseño compacto.",
+      "imagen": "🔌",
+      "categoria": "Audio",
+      "marca": "Apple",
+      "especificaciones": [
+        "Cancelación activa de ruido",
+        "Batería: 6 horas (30 con estuche)",
+        "Carga: Wireless MagSafe",
+        "Resistencia: IPX4",
+        "Audio espacial",
+        "Micrófonos: Cancelación de ruido"
+      ],
+      "stock": 45,
+      "rating": 4.8
+    },
+    {
+      "id": 8,
+      "nombre": "iPad Pro M2",
+      "precio": 1099,
+      "descripcion": "Tablet profesional con chip M2 y pantalla Liquid Retina XDR",
+      "descripcionLarga": "El iPad Pro con chip M2 ofrece rendimiento profesional en un dispositivo portátil. Perfecto para creativos, diseñadores y profesionales que necesitan potencia sobre la marcha.",
+      "imagen": "📟",
+      "categoria": "Tablets",
+      "marca": "Apple",
+      "especificaciones": [
+        "Pantalla: 12.9\" Liquid Retina XDR",
+        "Chip: Apple M2",
+        "Almacenamiento: 256GB",
+        "Cámara: 12MP + LiDAR",
+        "Conectividad: Thunderbolt / USB 4",
+        "Compatibilidad: Apple Pencil 2"
+      ],
+      "stock": 18,
+      "rating": 4.7
+    },
+    {
+      "id": 9,
+      "nombre": "Nintendo Switch OLED",
+      "precio": 349,
+      "precioOriginal": 399,
+      "descripcion": "Consola híbrida con pantalla OLED de 7 pulgadas",
+      "descripcionLarga": "La Nintendo Switch OLED mejora la experiencia de juego con una vibrante pantalla OLED de 7\", audio mejorado y base ajustable. Juega en casa o en movimiento.",
+      "imagen": "🎯",
+      "categoria": "Gaming",
+      "marca": "Nintendo",
+      "especificaciones": [
+        "Pantalla: 7\" OLED",
+        "Almacenamiento: 64GB",
+        "Modos: TV, Mesa, Portátil",
+        "Batería: 4.5-9 horas",
+        "Audio: Altavoces mejorados",
+        "Conectividad: Wi-Fi, Bluetooth"
+      ],
+      "oferta": true,
+      "descuento": 13,
+      "stock": 22,
+      "rating": 4.6
+    },
+    {
+      "id": 10,
+      "nombre": "Samsung Galaxy S24 Ultra",
+      "precio": 1299,
+      "descripcion": "Smartphone flagship con S Pen integrado y cámara 200MP",
+      "descripcionLarga": "El Galaxy S24 Ultra combina productividad y creatividad con el S Pen integrado, cámara de 200MP y inteligencia artificial avanzada. El máximo exponente de la tecnología Android.",
+      "imagen": "📲",
+      "categoria": "Smartphones",
+      "marca": "Samsung",
+      "especificaciones": [
+        "Pantalla: 6.8\" Dynamic AMOLED 2X",
+        "Chip: Snapdragon 8 Gen 3",
+        "Cámara: 200MP + 50MP + 12MP + 10MP",
+        "Almacenamiento: 512GB",
+        "S Pen integrado",
+        "Batería: 5000mAh"
+      ],
+      "stock": 14,
+      "rating": 4.8
+    },
+    {
+      "id": 11,
+      "nombre": "Dell XPS 13 Plus",
+      "precio": 1499,
+      "precioOriginal": 1699,
+      "descripcion": "Laptop premium con diseño sin bordes y teclado táctil",
+      "descripcionLarga": "El XPS 13 Plus redefine la elegancia en laptops con su diseño sin bordes, teclado táctil capacitivo y rendimiento de última generación. Para quienes buscan lo mejor.",
+      "imagen": "💼",
+      "categoria": "Laptops",
+      "marca": "Dell",
+      "especificaciones": [
+        "Pantalla: 13.4\" OLED 4K",
+        "Procesador: Intel Core i7",
+        "Memoria: 16GB LPDDR5",
+        "Almacenamiento: 1TB SSD",
+        "Teclado: Táctil capacitivo",
+        "Batería: Hasta 12 horas"
+      ],
+      "oferta": true,
+      "descuento": 12,
+      "stock": 6,
+      "rating": 4.5
+    },
+    {
+      "id": 12,
+      "nombre": "Bose QuietComfort Ultra",
+      "precio": 429,
+      "descripcion": "Audífonos con cancelación de ruido y audio espacial",
+      "descripcionLarga": "Los QuietComfort Ultra de Bose ofrecen la mejor cancelación de ruido del mercado combinada con audio espacial de última generación. Sonido puro y inmersivo.",
+      "imagen": "🎵",
+      "categoria": "Audio",
+      "marca": "Bose",
+      "especificaciones": [
+        "Cancelación de ruido adaptativa",
+        "Audio espacial Bose Immersive",
+        "Batería: 24 horas",
+        "Carga rápida: 15 min = 2.5 horas",
+        "Conectividad: Bluetooth 5.3",
+        "Asistentes: Google, Alexa"
+      ],
+      "stock": 28,
+      "rating": 4.7
+    }
+  ]
+}
